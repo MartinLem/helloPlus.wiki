@@ -1,4 +1,4 @@
-## Exemple
+## Exemple d'utilisation
 ```
 ./bindist/bin/hello.bat --i samples/nom.csv
 
